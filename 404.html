@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>404 Not Found</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap');
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #2f3245;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #e0e0e0;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+      padding: 40px 60px;
+      text-align: center;
+      box-shadow: 0 -16px 32px rgba(0, 0, 0, 0.5);
+      backdrop-filter: saturate(180%) blur(24px);
+      -webkit-backdrop-filter: saturate(180%) blur(24px);
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      width: 320px;
+      max-width: 90vw;
+    }
+
+    .glass-card h1 {
+      font-size: 9rem;
+      margin: 0 0 10px;
+      font-weight: 800;
+      color: #f0f0f3;
+      user-select: none;
+    }
+
+    .glass-card h2 {
+      font-size: 1.8rem;
+      margin: 0 0 20px;
+      font-weight: 600;
+      color: #d0d0d8;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      user-select: none;
+    }
+
+    .glass-card p {
+      font-size: 1rem;
+      margin: 0 0 30px;
+      color: #b0b0b8;
+      line-height: 1.4;
+    }
+
+    .glass-card a {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 14px;
+      padding: 14px 32px;
+      font-weight: 700;
+      color: #fff;
+      text-decoration: none;
+      transition: background 0.3s ease, transform 0.2s ease;
+      box-shadow:
+        0 -2px 10px rgba(0, 0, 0, 0.4);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-top: 1px solid rgba(255, 255, 255, 0.3);
+      user-select: none;
+    }
+    .glass-card a:hover,
+    .glass-card a:focus {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 400px) {
+      .glass-card {
+        padding: 30px 20px;
+        width: 90%;
+        margin: 0 auto;
+        margin-left: 10px;
+        margin-right: 10px;
+      }
+      .glass-card h1 {
+        font-size: 6rem;
+      }
+      .glass-card h2 {
+        font-size: 1.4rem;
+        letter-spacing: 2.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="glass-card" role="main" aria-label="404 Page Not Found">
+    <h1>404</h1>
+    <h2>Page Not Found</h2>
+    <p>Sorry, the page you’re looking for doesn’t exist or has been moved.</p>
+    <a href="index.html" aria-label="Go back to homepage">Go Back Home</a>
+  </main>
+</body>
+</html>
